@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+		<meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+		<title>Hello, World!</title>
+</head>
+
+		
+<style>
+/* Reset básico y tipografía general */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+/* Encabezados */
+h1 {
+  color: #1a73e8;
+  font-size: 2.2rem;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  color: #5f6368;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+/* Para evitar que el h3 vacío ocupe espacio innecesario */
+h3 {
+  display: none;
+}
+
+/* Imagen */
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Camara e Entradas de Texto / Número */
+input[type="number"] {
+  width: 180px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+}
+
+/* Desplegable / Select */
+select#paises {
+  width: 180px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  background-color: #ffffff;
+  color: #333;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select#paises:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+}
+
+
+
+</style>
+<body>
+		<h1>
+				antonio
+		</h1>
+		
+		<h2> hh </h2>
+		<h3></h3>
+		
+		<img src="image.png" width="100px">
+		
+		<input type="number">
+		
+
+<select id="paises" name="paises">
+  <option value="es">España</option>
+  <option value="mx" selected>México</option>
+  <option value="ar">Argentina</option>
+</select>
+
+</body>
+</html>
